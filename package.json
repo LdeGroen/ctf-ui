@@ -32,7 +32,7 @@
   },
   "devDependencies": {
     "@babel/cli": "^7.25.0",
-    "@babel/core": "^7.25.0",
+    "@babel/core": "^7.29.16",
     "@babel/preset-react": "^7.25.0"
   },
   "repository": {
