@@ -37,7 +37,7 @@ export const useTranslation = () => {
 export const LanguageSwitcher = ({
     languages = ['nl', 'en'],
     className = 'absolute top-4 right-4 flex space-x-2',
-    activeClass = 'bg-cyan-400 text-[#20747F] font-bold',
+    activeClass = 'bg-cyan-400 text-[#2A8085] font-bold',
     inactiveClass = 'bg-white/20 text-white',
 }) => {
     const { language, setLanguage } = useTranslation();

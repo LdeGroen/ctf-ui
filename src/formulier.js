@@ -239,7 +239,7 @@ export class ErrorBoundary extends React.Component {
 
     render() {
         if (!this.state.gecrasht) return this.props.children;
-        const { kleur = '#20747F', bewaard = false } = this.props;
+        const { kleur = '#2A8085', bewaard = false } = this.props;
 
         const nl = bewaard
             ? 'Wat je al had ingevuld is bewaard. Herlaad de pagina om verder te gaan; kom je er niet uit, mail dan naar info@cafetheaterfestival.nl.'

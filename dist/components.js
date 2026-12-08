@@ -5,7 +5,7 @@
 
 import React, { useState } from 'react';
 import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
-export const CTF_GREEN = '#20747F';
+export const CTF_GREEN = '#2A8085';
 export const CTF_BLUE = '#78b5e3';
 
 // ---------------------------------------------------------------- AppShell
@@ -66,7 +66,7 @@ export const SelectorNav = ({
   className: "flex justify-center flex-wrap gap-3 sm:gap-4 mb-10",
   children: items.map(item => /*#__PURE__*/_jsx("button", {
     onClick: () => onChange(item),
-    className: `px-6 py-3 text-lg font-semibold rounded-lg shadow-md transition-transform transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-[#20747F] focus:ring-white ${value === item ? 'bg-white text-[#20747F]' : 'text-white'}`,
+    className: `px-6 py-3 text-lg font-semibold rounded-lg shadow-md transition-transform transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-[#2A8085] focus:ring-white ${value === item ? 'bg-white text-[#2A8085]' : 'text-white'}`,
     style: {
       backgroundColor: value !== item ? accent : ''
     },
@@ -91,7 +91,7 @@ export const Card = ({
   errorText = 'Beeld niet beschikbaar',
   accent = CTF_BLUE
 }) => {
-  const placeholder = text => `https://placehold.co/600x400/20747F/FFFFFF?text=${encodeURIComponent(text)}`;
+  const placeholder = text => `https://placehold.co/600x400/2A8085/FFFFFF?text=${encodeURIComponent(text)}`;
   return /*#__PURE__*/_jsxs("a", {
     href: href,
     target: "_blank",
@@ -143,7 +143,7 @@ export const SubmitButton = ({
 // variant="light" (witte kaart, stamgast/vrijwilliger) of
 // variant="dark" (glas-op-groen, veiligheid).
 const FIELD_STYLES = {
-  light: 'w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#20747F] focus:border-transparent outline-none transition',
+  light: 'w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#2A8085] focus:border-transparent outline-none transition',
   dark: 'w-full px-4 py-2 bg-white/10 border border-white/30 rounded-lg text-white placeholder-gray-300 focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400 outline-none transition'
 };
 const LABEL_STYLES = {

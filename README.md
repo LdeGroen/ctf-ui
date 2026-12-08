@@ -74,7 +74,7 @@ export const { pushSupported, getPushState, enablePush, disablePush } =
 ### `ctf-ui/components`
 - Display-familie: `AppShell`, `StatusMessage`, `SelectorNav`, `CardGrid`, `Card`
 - Formulieren-familie: `FormField` (variant `light`/`dark`), `SubmitButton`, `useSubmitForm`
-- Kleur-constanten: `CTF_GREEN` (#20747F), `CTF_BLUE` (#78b5e3)
+- Kleur-constanten: `CTF_GREEN` (#2A8085), `CTF_BLUE` (#78b5e3)
 
 ### `ctf-ui/tekst` (v0.4.0)
 `slugify`, `escHtml`, `escAttr`, `escHtmlStreng`, `parseDateForSorting`. Zonder
