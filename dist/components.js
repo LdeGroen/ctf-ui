@@ -26,7 +26,7 @@ export const AppShell = ({
       className: "absolute top-4 right-4 h-16 sm:h-20 z-20",
       children: /*#__PURE__*/_jsx("img", {
         src: logoSrc || `${typeof process !== 'undefined' && process.env && process.env.PUBLIC_URL || ''}/logo.png`,
-        alt: "Caf\xE9 Theater Festival Logo",
+        alt: "Café Theater Festival Logo",
         className: "h-full w-auto",
         onError: e => {
           e.target.style.display = 'none';

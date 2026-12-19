@@ -308,7 +308,7 @@ export class ErrorBoundary extends React.Component {
             fontWeight: 600,
             cursor: 'pointer'
           },
-          children: "Pagina herladen \xB7 Reload"
+          children: "Pagina herladen · Reload"
         })]
       })
     });
