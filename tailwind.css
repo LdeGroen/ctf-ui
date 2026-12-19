@@ -1,0 +1,23 @@
+/*
+ * Gedeeld Tailwind 4-thema voor alle CTF-apps: dezelfde huisstijlkleuren als
+ * tailwind-preset.js (Tailwind 3), nu als CSS. Gebruik in de CSS van de app:
+ *
+ *   @import 'tailwindcss';
+ *   @import 'ctf-ui/tailwind.css';
+ *
+ * Verander je een kleur, verander hem dan ook in tailwind-preset.js, zolang
+ * er nog apps op Tailwind 3 draaien.
+ */
+@theme {
+  --color-ctf-green: #2A8085;
+  --color-ctf-dark-green: #1a5c66;
+  --color-ctf-blue: #78b5e3;
+}
+
+/*
+ * De componenten van dit pakket staan in node_modules, en die map slaat
+ * Tailwind standaard over. Zonder deze regel snoeit hij de klassen weg die
+ * alleen in ctf-ui voorkomen, en verschijnt een app die er volledig op draait
+ * zonder opmaak (zie de toelichting in tailwind-preset.js).
+ */
+@source './dist';
