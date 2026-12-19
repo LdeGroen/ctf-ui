@@ -144,7 +144,7 @@ export const SubmitButton = ({
 // variant="dark" (glas-op-groen, veiligheid).
 const FIELD_STYLES = {
   light: 'w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#2A8085] focus:border-transparent outline-none transition',
-  dark: 'w-full px-4 py-2 bg-white/10 border border-white/30 rounded-lg text-white placeholder-gray-300 focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400 outline-none transition'
+  dark: 'w-full px-4 py-2 bg-white/10 border border-white/30 rounded-lg text-white placeholder:text-gray-300 focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400 outline-none transition'
 };
 const LABEL_STYLES = {
   light: 'block text-sm font-medium text-gray-700 mb-1',
