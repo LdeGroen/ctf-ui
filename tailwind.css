@@ -21,3 +21,15 @@
  * zonder opmaak (zie de toelichting in tailwind-preset.js).
  */
 @source './dist';
+
+/*
+ * Tailwind 4 geeft knoppen de gewone pijl in plaats van het handje (zoals de
+ * browser zelf doet). Onze apps leunen op het handje van Tailwind 3, en
+ * zetten nergens cursor-pointer op een knop; dit houdt dat gelijk.
+ */
+@layer base {
+  button:not(:disabled),
+  [role='button']:not(:disabled) {
+    cursor: pointer;
+  }
+}
