@@ -33,3 +33,21 @@
     cursor: pointer;
   }
 }
+
+/* Invoervelden zoals in Tailwind 3. Tailwind 4 maakt input, select en
+   textarea standaard doorzichtig en de placeholder een halfdoorzichtige
+   tekstkleur; in Tailwind 3 hielden velden het wit van de browser en was de
+   placeholder gray-400. Zonder dit stond bijvoorbeeld het zoekveld van de
+   publiekssite ineens doorzichtig op de groene achtergrond. Een eigen
+   bg-/placeholder:-klasse op een veld gaat hier gewoon voor. */
+@layer base {
+  input:where(:not([type='button'], [type='reset'], [type='submit'], [type='checkbox'], [type='radio'], [type='range'], [type='color'], [type='file'], [type='image'])),
+  select,
+  textarea {
+    background-color: Field;
+  }
+  input::placeholder,
+  textarea::placeholder {
+    color: var(--color-gray-400);
+  }
+}
