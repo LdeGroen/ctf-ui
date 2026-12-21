@@ -91,7 +91,10 @@ export const Card = ({
   errorText = 'Beeld niet beschikbaar',
   accent = CTF_BLUE
 }) => {
-  const placeholder = text => `https://placehold.co/600x400/2A8085/FFFFFF?text=${encodeURIComponent(text)}`;
+  // Een data-URI en geen placehold.co: de CSP van de sites laat alleen
+  // data: en eigen domeinen toe, en dan bleef onError het plaatje steeds
+  // opnieuw zetten (e.target.onerror = null stopt React's onError niet).
+  const placeholder = text => 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400"><rect width="600" height="400" fill="#2A8085"/><text x="300" y="200" fill="#fff" font-family="sans-serif" font-size="28" text-anchor="middle" dominant-baseline="middle">${String(text).replace(/[<&>]/g, '')}</text></svg>`);
   return /*#__PURE__*/_jsxs("a", {
     href: href,
     target: "_blank",
@@ -104,8 +107,9 @@ export const Card = ({
         alt: imageAlt || title,
         className: "w-full h-full object-cover transition-transform duration-300 group-hover:scale-110",
         onError: e => {
-          e.target.onerror = null;
-          e.target.src = placeholder(errorText);
+          if (e.currentTarget.dataset.terugval) return;
+          e.currentTarget.dataset.terugval = '1';
+          e.currentTarget.src = placeholder(errorText);
         }
       })
     }), /*#__PURE__*/_jsx("div", {
